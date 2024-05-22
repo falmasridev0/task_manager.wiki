@@ -70,7 +70,7 @@ The platform provides different dashboards for managers and employees, ensuring 
 
 ### Screen shots
 1. Login Page:
-![login](https://github.com/falmasridev0/task_manager/assets/125072227/d3352479-71e6-402e-bd59-548f5498bdc5)
+![login](https://github.com/falmasridev0/task_manager/assets/125072227/1c52ce85-979d-4b0b-8295-36d9ddc56e12)
 2. Manager Page:
 ![manager](https://github.com/falmasridev0/task_manager/assets/125072227/990efbee-e406-4e45-b2f0-c620e71c3eaa)
 3. Employee Page:
